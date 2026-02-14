@@ -55,7 +55,7 @@ const Settings = () => {
             try {
                 const json = JSON.parse(event.target.result);
                 const count = await importData(json);
-                alert(`Successfully imported ${count} new items!`);
+                // alert(`Successfully imported ${count} new items!`);
             } catch (err) {
                 alert('Invalid JSON file');
             }

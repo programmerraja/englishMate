@@ -18,7 +18,7 @@ const DockedVocabForm = ({ isOpen, onClose }) => {
         if (!form.word) return alert("Word is required");
         try {
             await saveVocabularyItem(form);
-            alert("Word saved!");
+            // alert("Word saved!");
             setForm({ word: '', meaning: '', example: '', notes: '' });
             onClose();
         } catch (e) {

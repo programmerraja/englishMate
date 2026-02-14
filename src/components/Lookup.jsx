@@ -33,7 +33,7 @@ const Lookup = ({ initialQuery = '' }) => {
         if (!result) return;
         try {
             await saveVocabularyItem({ ...result, notes });
-            alert(`Saved: ${result.word}`);
+            // alert(`Saved: ${result.word}`);
             setNotes(''); // Clear notes after save
         } catch (err) {
             console.error(err);
